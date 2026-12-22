@@ -23,9 +23,9 @@ W169 = "ppt169-editorial"
 TOTAL = 6
 
 PAPER, INK, LEMON, DEEP_LEMON, MUTED, RULE, WHITE = "#F7F3E8", "#111111", "#FFE500", "#6E6000", "#5C5C5C", "#D9D9D9", "#FFFFFF"
-SERIF = "Georgia, 'Times New Roman', serif"
+SERIF = "Georgia, serif"
 NARROW = "'Arial Narrow', Arial, sans-serif"
-SANS = "Arial, Helvetica, sans-serif"
+SANS = "Arial, sans-serif"
 
 
 def kicker(p, id_, lines, x, y, fill=INK, anchor=None, lh=1.6, weight="bold"):

@@ -17,6 +17,8 @@ REQ_SCRIPTS = ["svg_quality_checker.py", "svg_to_pptx.py", "finalize_svg.py",
 REQ_REFS = ["executor-base.md", "strategist-template.md", "artifact-ownership.md"]
 REQ_FILES = ["workflows/routing.md", "templates/styles/README.md"]
 
+SUPPORTED_MAJORS = {6, 7, 8}
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pm", required=True, help="ppt-master root (contains SKILL.md)")
@@ -55,11 +57,11 @@ def main():
     if not tested:
         warns.append('no end-to-end tested version declared; this checks maintenance interfaces only')
     elif ver and ver not in tested:
-        major = ver.split(".")[0]
-        if any(t.split(".")[0] == major for t in tested):
-            warns.append(f"ppt-master {ver} not in tested list {tested} (same major) - maintenance smoke check only; follow the selected runtime gate cadence")
+        major = int(ver.split(".")[0])
+        if major in SUPPORTED_MAJORS:
+            warns.append(f"ppt-master {ver} not in tested list {tested} (supported major) - maintenance smoke check only; follow the selected runtime gate cadence")
         else:
-            errs.append(f"ppt-master {ver} major differs from tested {tested} - re-verify graft points before use")
+            errs.append(f"ppt-master {ver} major is outside supported {sorted(SUPPORTED_MAJORS)} (tested {tested}) - re-verify graft points before use")
     for s in REQ_SCRIPTS:
         if not (pm / "scripts" / s).exists(): errs.append(f"missing script scripts/{s}")
     for r in REQ_REFS:

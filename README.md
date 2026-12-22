@@ -24,7 +24,7 @@
 
 ## 快速开始
 
-本包是一个标准 Agent Skill（`SKILL.md` + `scripts/`），可用于 Claude Code、Codex、WorkBuddy 等支持 Agent Skills 的 agent。它依赖 [PPT Master](https://github.com/hugohe3/ppt-master) 6.7.x 来跑流程和导出。
+本包是一个标准 Agent Skill（`SKILL.md` + `scripts/`），可用于 Claude Code、Codex、WorkBuddy 等支持 Agent Skills 的 agent。它依赖 [PPT Master](https://github.com/hugohe3/ppt-master) 8.x（兼容 6.x–8.x）来跑流程和导出。
 
 **一键安装**（会把本包和 GitHub 上最新 release 的 ppt-master 并排放进各 agent 的 skills 目录；已装过 ppt-master 的会直接复用）：
 
@@ -69,9 +69,10 @@ agent 的入口与「一句 brief → 大师级 deck」的判断见 [SKILL.md](S
 
 ## 质量与兼容
 
-- 四套 Style 均通过官方 `svg_quality_checker.py --template-mode --canonical-authoring`；A4 Layout 同样通过（32 个 OK、1 条非阻断提示、0 个错误）。
+- 四套 Style 均通过官方 `svg_quality_checker.py --template-mode --canonical-authoring`；A4 Layout 同样通过（修复 `03ad_content_feature_panel.svg` 冗余字号后复查为 33/33、0 警告、0 错误）。
 - 四套主题分别运行 `framework/scripts/compat_check.py --theme <id>` 均返回 `OK`，覆盖契约、Style 校验、`use_when`/`avoid_when` 与 Theme DNA 字段、两套 Layout 的 template-mode 校验，以及 Style + Layout 组合的 `apply_template` dry-run。**`compat_check` 是本仓库的维护脚本，上游没有这个命令**；`PM/scripts/svg_compatibility.py` 是导出器内部归一化，也不是工作区校验器。该结果只是冒烟，不等于完整生成验收。
-- Boardroom 的 15 页已用 PPT Master 6.7.3 实际生成、导出，并逐页检查封面、图表页、记分页与结束页；NatGeo、Fashion 的 `theme.json` 记录 6.7.3 为 `tested_with_ppt_master`；Brand Geometry 只记录了 6.7.3 的兼容性审阅，**尚无端到端 tested 版本**。
+- **PPT Master 8.0.1**：`fashion` + `ppt169-editorial` 已完成 8 页 Quick Mode 端到端生成、导出（`svg_quality_checker` 0 阻断 / 0 警告，`postflight passed`、`warning_categories=0`）与 OPC 校验（`pptx_opc_validation.py` 退出 0），故 `fashion` 的 `tested_with_ppt_master` 记录 `["8.0.1", "6.7.3"]`；其余三套主题目前仅在 `compatibility_reviewed_with` 中记录 `8.0.1`。本机无 LibreOffice，8.0.1 导出文件未做桌面端渲染目视检查。
+- **PPT Master 6.7.3（历史基线）**：Boardroom 的 15 页已用 6.7.3 实际生成、导出，并逐页检查封面、图表页、记分页与结束页；NatGeo、Fashion 的 `theme.json` 保留 6.7.3；Brand Geometry 尚无端到端 tested 版本。
 - 上游脚本需要 Python 3.12（系统 3.9 会因 `str | None` 语法失败）。运行示例：
 
 ```sh

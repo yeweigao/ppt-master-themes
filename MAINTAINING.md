@@ -117,20 +117,24 @@ uv run --python 3.12 --with pillow --with pyyaml python \
 
 | Runtime                      | 必须遵守的序列                                                                                                                                                                                          |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Default Generate**         | 建/验项目（`project_manager.py validate`）→ early checker → 计划/资源确认 → final checker → `finalize_svg.py` → `svg_to_pptx.py` 导出、postflight/OPC → 需要时 `verify-charts`、显式 opt-in 的 `visual-review`、动画/旁白阶段 |
-| **Quick Generate**           | 无锁（lockless）final checker → 导出必须匹配该 checker 报告；**不运行** `finalize_svg.py`；可选资源/来源产物不生成正式 Design Spec/lock                                                                                         |
+| **Guided Mode（旧称 Default）** | 建/验项目（`project_manager.py validate`）→ early checker → 计划/资源确认 → final checker → `finalize_svg.py` → `svg_to_pptx.py` 导出、postflight/OPC → 需要时 `verify-charts`、显式 opt-in 的 `visual-review`、动画/旁白阶段 |
+| **Quick Mode（8.x 默认）**      | 无锁（lockless）`svg_quality_checker.py --quick-generate --canonical-authoring --stage final --receipt json`（`svg_output/` 须 `01_`–`NN_` 连续编号）→ `svg_to_pptx.py --quick-generate` 导出必须匹配该报告；**不运行** `finalize_svg.py` |
 | **Edit Native**              | 使用原生交付检查 `pptx_delivery_check.py`；不经过 SVG 重建，不嫁接 Master/Layout                                                                                                                                   |
 | **Image to PPTX / Beautify** | 各自的保真边界与 profile 合同优先；不因本包主题而改写页面不变量                                                                                                                                                             |
 
 本包**不**强推 `--no-notes`、不关闭 native charts/tables、不在 Quick 上跑 Default 门、不在报告指纹之后重写 SVG、不把 `finalize_svg.py` 塞进 Quick。脚本参数以当前安装版本为准；上面是交接顺序，不是可复制到所有项目的万能命令。
 
-### 5.4 当前验证证据（截至 2026-10-24）
+### 5.4 当前验证证据（更新至 2026-12-22）
 
+- **PPT Master 8.0.1（2026-12-22 实测）**：
+  - `attribution_guard.py` 通过（退出 0）；`scripts/ensure_ppt_master.py` 在全局并排安装后返回 `status: "found"`、`version: "8.0.1"`、`tested: true`。
+  - **Quick Mode 端到端**：`fashion` + `ppt169-editorial` 完成 8 页从 `apply_template.py` → 8 张规范结构化 SVG → `svg_quality_checker.py --quick-generate --canonical-authoring --stage final --receipt json`（`blocking_count: 0`, `warning_count: 0`）→ `svg_to_pptx.py --quick-generate`（1 Master、8 Layout、55 个占位符、`postflight status=passed`、`warning_categories=0`）→ `pptx_opc_validation.py`（退出 0）。因此仅 `fashion` 在 `tested_with_ppt_master` 中新增 `8.0.1`。
+  - **尚未在 8.0.1 覆盖**：Guided Mode 全流程、`theme_confirm.py`、`theme_build.py`、演讲者备注、其余三套主题的端到端生成，以及 PowerPoint / LibreOffice 视觉渲染（本次环境无 `soffice`）。
 - **四套 Style workspace**：均通过官方 `svg_quality_checker.py --template-mode --canonical-authoring`。Boardroom 的首轮失败源于 `Argument Flow & Reading Hierarchy` 字段名；改为 `Argument Flow` 后通过。
-- **A4 Layout**：33 个文件全部检查；32 个 OK、1 条非阻断提示、0 个错误，退出码 0；使用 `--format a4` 也通过（加入 §IV Structural philosophy 后复查仍通过）。
-- **16:9 Layout**：17 个原型 `--template-mode --canonical-authoring --format ppt169` 全部通过、0 警告；`template_preview_pptx.py` 导出 17 页、1 Master、17 Layout、126 个占位符。
-- **本包冒烟**：四套主题的 `compat_check.py --theme <id>` 均返回 `OK`（含发现字段、Theme DNA / Extension Rule、两套 Layout 各自画布的 template-mode 校验与 Style + Layout 组合 dry-run；删掉任一字段会返回 BLOCKED）；Brand Geometry 返回“没有端到端 tested 版本”的警告。该结果只是接口冒烟。
-- **端到端记录**：Boardroom 15 页以 PPT Master 6.7.3 实际生成、导出，并逐页检查过封面、图表页、记分页与结束页；NatGeo、Fashion 的 `theme.json` 记录 `6.7.3`（以各自记录为准）；Brand Geometry 仅记录兼容性审阅，尚无端到端 tested 版本。记录不等于对所有目标环境的永久保证。
+- **A4 Layout**：33 个文件全部检查；修复 `03ad_content_feature_panel.svg` 冗余 `font-size="24"` 后于 2026-12-22 复查为 33/33 OK、0 警告、0 错误（退出码 0）。`template_preview_pptx.py` 在 8.0.1 导出 33 页、1 Master、33 Layout、257 个占位符，OPC 通过。
+- **16:9 Layout**：17 个原型 `--template-mode --canonical-authoring --format ppt169` 全部通过、0 警告；`template_preview_pptx.py` 在 8.0.1 导出 17 页、1 Master、17 Layout、126 个占位符，OPC 通过。
+- **本包冒烟**：四套主题的 `compat_check.py --theme <id>` 在支持 `{6, 7, 8}` 主版本后返回 `OK`（含发现字段、Theme DNA / Extension Rule、两套 Layout 各自画布的 template-mode 校验与 Style + Layout 组合 dry-run）；该结果只是接口冒烟。
+- **6.7.3 历史端到端记录（2026-10-24）**：Boardroom 15 页以 PPT Master 6.7.3 实际生成、导出，并逐页检查过封面、图表页、记分页与结束页；NatGeo、Fashion 的 `theme.json` 保留 `6.7.3`；Brand Geometry 仅记录兼容性审阅，尚无端到端 tested 版本。记录不等于对所有目标环境的永久保证。
 - **网站**：源码与构建产物均展示四个主题章节（01–04，Fashion 为 02）和 33 个版式；`npm run build` / `npm run check` 应保持通过。
 
 ## 6. 维护、网站与发布

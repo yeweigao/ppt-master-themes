@@ -1,11 +1,11 @@
-# UPSTREAM CONTRACT — ppt-master 6.7.x 的 kind / route / workspace 细节
+# UPSTREAM CONTRACT — ppt-master 8.x（兼容 6.x–8.x）的 kind / route / workspace 细节
 
 SKILL.md 只留指向。本文件是完整交接说明，按需读取；冲突时以宿主安装的
 `PM/SKILL.md`、`PM/workflows/routing.md` 与对应 kind 的 README 为准。
 
 ## 1. 先理解上游：四种 kind、三条 route
 
-以下不是本包的定义，而是对独立安装的 ppt-master 6.7.x 的交接说明。发生冲突时，以宿主版本里的 `PM/SKILL.md`、`PM/workflows/routing.md` 与对应 kind 的 README 为准。
+以下不是本包的定义，而是对独立安装的 ppt-master 8.x（兼容 6.x–8.x）的交接说明。发生冲突时，以宿主版本里的 `PM/SKILL.md`、`PM/workflows/routing.md` 与对应 kind 的 README 为准。
 
 ### 1.1 正好四种 kind，没有第五种
 

@@ -22,8 +22,8 @@ TOTAL = 8
 
 PAPER, NAVY, CYAN, RED = "#F7F5F0", "#071C2C", "#00A9F4", "#E3120B"
 STEEL, INK, MUTED, RULE, ON_NAVY, WHITE = "#8FA3B0", "#12232F", "#5F6E79", "#D5DCE1", "#C8D5DE", "#FFFFFF"
-SERIF = "Georgia, 'Times New Roman', serif"
-SANS = "Arial, Helvetica, sans-serif"
+SERIF = "Georgia, serif"
+SANS = "Arial, sans-serif"
 NOTE = "ILLUSTRATIVE EXHIBIT  ·  ALL FIGURES ARE DEMONSTRATION DATA"
 
 

@@ -2,8 +2,8 @@
 
 This document maps the theme package to ppt-master's existing authority. It is not a second
 runtime. The installed `SKILL.md`, `workflows/routing.md`, selected runtime and triggered modules
-own execution. The integration was reviewed against local ppt-master 6.7.3; historical examples
-reference 6.7.2. No package version or smoke check proves a full generation run.
+own execution. The integration was reviewed against ppt-master 8.0.1 (previously 6.7.3; historical examples
+reference 6.7.2). No package version or smoke check proves a full generation run.
 
 `ST` is this package's absolute root, `TH` the theme directory, `PM` the host/user-provided
 ppt-master absolute root, and `P` the project path owned by that runtime. Expand each path in
@@ -99,8 +99,8 @@ composition and effects, with charts, tables, typography and photos speaking the
 
 | Active request/runtime | Integration |
 |---|---|
-| Ordinary Default Generate | Explicit theme workspace participates in Stage 1; install only after confirmation, then inform Stage 2 |
-| Explicit Quick Generate | Pass an authorized exact workspace root; its runtime validates/applies it directly. No Stage-1 UI, Design Spec, lock, Default early gate, or Default export wrapper |
+| Guided Mode (formerly Default Generate) | Explicit theme workspace participates in Stage 1; install only after confirmation, then inform Stage 2 |
+| Quick Mode (8.x default) | Pass an authorized exact workspace root; validate and install directly via `apply_template.py`. No Stage-1 UI, Design Spec, lock, Guided early gate, or `finalize_svg.py`; run `svg_quality_checker.py --quick-generate --canonical-authoring --stage final --receipt json` (sequential `01_`–`NN_` filenames) before `svg_to_pptx.py --quick-generate` |
 | Beautify / Image to PPTX | Their fidelity boundaries win. Use only open design dimensions; do not infer permission to reword, reorder, replace identity assets or substitute imagery |
 | Edit Native PPTX | Existing native deck and native edit plan remain authoritative; this package may inform requested local styling, never silently regenerates the deck through SVG generation |
 | Create Template | Use its selected Brand/Style/Layout/Deck child contract. A theme method is Style; fixed identity or structure needs the appropriate separate kind |

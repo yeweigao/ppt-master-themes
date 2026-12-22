@@ -4,8 +4,15 @@
   "name": "National Geographic Editorial",
   "name_zh": "国家地理大片",
   "summary": "National Geographic-style editorial storytelling on warm rice paper with black, ink and lemon yellow: purposeful landscape photography, full-bleed frames under graded scrims, large serif display titles, condensed kickers and measured reading grids. Trim-edge images and continuous panoramas alternate with evidence-led information graphics.",
-  "use_when": ["纪实摄影、自然 / 旅行 / 田野研究", "长篇叙事，情境与证据并重", "研学、考察、项目纪实类手册"],
-  "avoid_when": ["纯文字汇报", "没有图片素材的数据页堆叠"],
+  "use_when": [
+    "纪实摄影、自然 / 旅行 / 田野研究",
+    "长篇叙事，情境与证据并重",
+    "研学、考察、项目纪实类手册"
+  ],
+  "avoid_when": [
+    "纯文字汇报",
+    "没有图片素材的数据页堆叠"
+  ],
   "tested_with_ppt_master": [
     "6.7.3",
     "6.7.2",
@@ -44,12 +51,12 @@
     "on_photo_text": "#FFFFFF"
   },
   "typography": {
-    "font_family": "Arial, Helvetica, sans-serif",
-    "title_family": "Georgia, \"Times New Roman\", serif",
-    "body_family": "Arial, Helvetica, sans-serif",
-    "kicker_family": "Arial Narrow, Arial, sans-serif",
+    "font_family": "Arial, sans-serif",
+    "title_family": "Georgia, serif",
+    "body_family": "Arial, sans-serif",
+    "kicker_family": "'Arial Narrow', sans-serif",
     "svg_stacks": {
-      "title": "Georgia, 'Times New Roman', serif",
+      "title": "Georgia, serif",
       "kicker": "Arial Narrow, Arial",
       "body": "Arial"
     },
@@ -163,6 +170,7 @@
     "需要背景气氛时考虑局部弥散色团、大片米纸底和淡几何线索；粒子或细颗粒随内容选择，实际导出保持局部范围，避免整页均匀染色。"
   ],
   "compatibility_reviewed_with": [
+    "8.0.1",
     "6.3.2"
   ]
 }

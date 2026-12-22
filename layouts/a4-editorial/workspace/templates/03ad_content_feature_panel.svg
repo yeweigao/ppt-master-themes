@@ -8,7 +8,7 @@
   <g id="kicker" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="780 100 400 44"><text data-pptx-carrier="true" x="780" y="124" fill="#62696D" font-size="17" letter-spacing="2">{{SECTION_NAME}}</text></g>
   <rect id="title-rule" data-pptx-role="decoration" x="780" y="172" width="44" height="6" fill="#20262A"/>
   <g id="title" data-pptx-placeholder="title" data-pptx-idx="3" data-pptx-bounds="780 194 400 200"><text data-pptx-carrier="true" x="780" y="284" fill="#20262A" font-size="68" font-weight="bold" letter-spacing="-1">{{PAGE_TITLE}}</text></g>
-  <g id="lead" data-pptx-placeholder="subtitle" data-pptx-idx="4" data-pptx-bounds="780 410 400 110"><text data-pptx-carrier="true" x="780" y="446" fill="#62696D" font-size="24">{{SUBTITLE}}</text></g>
+  <g id="lead" data-pptx-placeholder="subtitle" data-pptx-idx="4" data-pptx-bounds="780 410 400 110"><text data-pptx-carrier="true" x="780" y="446" fill="#62696D">{{SUBTITLE}}</text></g>
   <g id="body" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="780 570 400 600"><text data-pptx-carrier="true" x="780" y="602" fill="#20262A">{{CONTENT_AREA}}</text></g>
   <rect id="quote-rule" data-pptx-role="decoration" x="100" y="1330" width="60" height="4" fill="#FFFFFF"/>
   <g id="photo-quote" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="100 1360 540 260"><text data-pptx-carrier="true" x="100" y="1430" fill="#FFFFFF" font-size="52" font-style="italic" letter-spacing="-1">{{KEY_MESSAGE}}</text></g>

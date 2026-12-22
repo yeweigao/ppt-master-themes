@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Register project images in design_spec.md §VIII and spec_lock.md `## images`
-(format accepted by ppt-master 6.7.x svg_quality_checker).
+(format accepted by ppt-master 6.x–8.x svg_quality_checker).
 
 Usage:
   python3 register_images.py <project> [--source-note "user supplied"] \

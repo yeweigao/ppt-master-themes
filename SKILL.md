@@ -1,7 +1,7 @@
 ---
 name: ppt-master-themes
-description: 为 ppt-master 增加一套编辑设计系统：可扩展的 Style 主题（设计哲学 + 主题基因 + 展示样本）、共享的 A4 与 16:9 编辑 Layout 与图表文法，让生成的可编辑 PPTX 比通用风格更有判断、更一致。用户点名本包或其中的主题/版式，要做画册、手册、阅读型报告、16:9 演示、战略评审或纪实叙事，或要求瑞士国际主义、编辑杂志类风格时使用。流程由 ppt-master 6.7.x 负责。
-compatibility: 需要 ppt-master 6.7.x（scripts/ensure_ppt_master.py 负责定位或获取）、Python 3，以及能读文件和运行命令的 agent。适用于 Claude Code、Codex、WorkBuddy 等支持 Agent Skills 的宿主。
+description: 为 ppt-master 增加一套编辑设计系统：可扩展的 Style 主题（设计哲学 + 主题基因 + 展示样本）、共享的 A4 与 16:9 编辑 Layout 与图表文法，让生成的可编辑 PPTX 比通用风格更有判断、更一致。用户点名本包或其中的主题/版式，要做画册、手册、阅读型报告、16:9 演示、战略评审或纪实叙事，或要求瑞士国际主义、编辑杂志类风格时使用。流程由 ppt-master 8.x（兼容 6.x–8.x）负责。
+compatibility: 需要 ppt-master 8.x（兼容 6.x–8.x；scripts/ensure_ppt_master.py 负责定位或获取）、Python 3，以及能读文件和运行命令的 agent。适用于 Claude Code、Codex、WorkBuddy 等支持 Agent Skills 的宿主。
 ---
 
 # ppt-master-themes
@@ -34,7 +34,7 @@ python3 "$ST/scripts/ensure_ppt_master.py"
 |---|---|
 | `found` | 把 `pm` 记为 `PM`，按 `next` 运行 guard，然后进入 ppt-master 的流程。`tested: false` 时在交付说明里写明这个版本未经本包端到端测试 |
 | `missing` | 问用户：已有 ppt-master 的路径（再用 `--pm <路径>` 运行），或是否同意从 GitHub 下载最新 release（再用 `--fetch` 运行；指定版本用 `--ref <tag>`）。不要未经同意就下载 |
-| `version-mismatch` | 主版本号与本包面向的 6.x 不同，接口可能已变；告诉用户，问继续还是下载最新的 6.x release |
+| `version-mismatch` | 主版本号不在本包支持的 6.x / 7.x / 8.x 范围内，接口可能已变；告诉用户，问继续还是下载受支持版本（如最新 8.x release） |
 | `fetch-failed`，或宿主不能运行命令 | 说明原因；只交付设计方案（主题选择、页面计划、Design Spec 草案），明说导不出 PPTX |
 
 下载后如缺依赖，按输出提示安装 ppt-master 的 `requirements.txt`。给人用的一键安装见 `scripts/install.py`。
@@ -74,7 +74,7 @@ Style 与 Layout 两个根总是一起交接。装上后 ppt-master 的规划阶
 - 本包的根是未注册的**显式根**，不冒充库模板。用户问「有哪些模板」时，只列上游索引里的，另外说明本包的显式根。
 - 安装后只读项目内的 spec（如 `P/templates/design_spec.style.<id>.md`），不回本仓库读源 spec。模板是方法与结构输入，不决定受众、事实、页数或生产 flag。
 
-**Default Generate。** Stage 1 关闭前不检查模板、不安装、不做主题专属规划；主题也不参与受众、目标、交付形态的推荐。候选块和安装命令由脚本生成：
+**Guided Mode（旧称 Default Generate；显式要求规划/确认/Confirm UI 时进入）。** Stage 1 关闭前不检查模板、不安装、不做主题专属规划；主题也不参与受众、目标、交付形态的推荐。候选块和安装命令由脚本生成：
 
 ```sh
 python3 "$ST/scripts/list_themes.py" --roots <theme-id> <layout-id>
@@ -82,7 +82,7 @@ python3 "$ST/scripts/list_themes.py" --roots <theme-id> <layout-id>
 
 它输出写进 `recommendations.stage1.json` 的 `template_options`（含 `explicit_workspace_roots` 与 `default_mode: templates`），以及 Stage 1 确认后要运行的官方安装命令 `apply_template.py "$P" --root … --root …`。两个根在确认界面里都不会被预选（ppt-master 只预选唯一的根），所以在 Stage 1 的说明里明确推荐勾选这两个，并说明为什么；不要把 ppt-master 库里的模板列为推荐。`apply_template.py` 会对每个根重跑模板检查并写 `template_install.json`；`--skip-validation` 只能在同一轮已经跑过检查之后用，不能用来掩盖失败。
 
-**Quick Generate。** 用户明确选 Quick 时，精确的绝对根就是完整选择：交接本包的 Style 根和对应画布的 Layout 根，每个 kind 最多一个；不伪造候选 JSON、确认记录或 lock。按 Quick 自己的无锁 final checker 与导出合同完成，不运行 `finalize_svg.py`。
+**Quick Mode（`ppt-master` 8.x 默认路径）。** 精确的绝对根就是完整选择：直接通过 `apply_template.py` 交接本包的 Style 根和对应画布的 Layout 根，每个 kind 最多一个；不伪造候选 JSON、确认记录或 lock。导出前按 8.x 合同先通过 `svg_quality_checker.py "$P" --quick-generate --canonical-authoring --stage final --receipt json`（`svg_output/` 文件名须按 `01_`–`NN_` 连续编号），再用 `svg_to_pptx.py "$P" --quick-generate` 导出；不运行 `finalize_svg.py`。
 
 **其他 route。** Edit Native PPTX 保留原稿的原生设计，本包最多为用户要求的局部样式提供方法，不把整份 deck 重建为 SVG，也不往旧文件里嫁接 Master/Layout。Beautify 与 Image to PPTX 的保真边界优先，不因主题而改写、重排或替换身份资产与影像。已有的 PPTX/SVG 不能原地升级为带 Master/Layout/占位符的结构；需要结构时先走 Create Template，再在新的 Generate 项目里使用。新建或入库可复用工作区走上游 Create Template（细节见 [MAINTAINING.md](MAINTAINING.md) §4）。kind、route 与 workspace 形状见 [Upstream Contract](framework/UPSTREAM_CONTRACT.md)，交接全图见 [Graft](framework/GRAFT.md)。
 

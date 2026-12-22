@@ -18,16 +18,16 @@
   <ns0:rect x="80" y="50" width="232" height="34" fill="#E3120B" data-pptx-role="decoration" id="theme-deco-02" />
   <ns0:rect x="80" y="572" width="56" height="4" fill="#00A9F4" data-pptx-role="decoration" id="theme-deco-03" />
   <ns0:g id="kicker" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="80 48 800 36">
-    <ns0:text data-pptx-carrier="true" x="96" y="72" fill="#FFFFFF" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2">STRATEGY / REVIEW</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="96" y="72" fill="#FFFFFF" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2">STRATEGY / REVIEW</ns0:text>
   </ns0:g>
   <ns0:g id="title" data-pptx-placeholder="title" data-pptx-idx="3" data-pptx-bounds="80 410 960 170">
-    <ns0:text data-pptx-carrier="true" x="80" y="476" fill="#FFFFFF" font-size="60" font-family="Georgia, 'Times New Roman', serif">The next advantage<ns0:tspan x="80" dy="67.2">is operational.</ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="80" y="476" fill="#FFFFFF" font-size="60" font-family="Georgia, serif">The next advantage<ns0:tspan x="80" dy="67.2">is operational.</ns0:tspan>
     </ns0:text>
   </ns0:g>
   <ns0:g id="subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="4" data-pptx-bounds="80 590 760 50">
-    <ns0:text data-pptx-carrier="true" x="80" y="616" fill="#FFFFFF" font-size="22" font-family="Georgia, 'Times New Roman', serif">Growth is no longer the constraint. The operating model is.</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="80" y="616" fill="#FFFFFF" font-size="22" font-family="Georgia, serif">Growth is no longer the constraint. The operating model is.</ns0:text>
   </ns0:g>
   <ns0:g id="edition" data-pptx-placeholder="date" data-pptx-idx="5" data-pptx-bounds="80 656 760 30">
-    <ns0:text data-pptx-carrier="true" x="80" y="678" fill="#C8D5DE" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2">BOARDROOM EDITION  ·  ISSUE 07  ·  OCTOBER 2026</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="80" y="678" fill="#C8D5DE" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2">BOARDROOM EDITION  ·  ISSUE 07  ·  OCTOBER 2026</ns0:text>
   </ns0:g>
 </ns0:svg>

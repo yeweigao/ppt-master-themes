@@ -23,8 +23,8 @@ TOTAL = 8
 
 PAPER, WARM, INK, BLUE, DEEP = "#FFFFFF", "#F7F5EE", "#14191C", "#14228F", "#0E1530"
 GOLD, MUTED, LINE, PALE, BLUE_PALE, WHITE = "#A98B28", "#667077", "#D8D5CC", "#EEF0F4", "#E4E8F2", "#FFFFFF"
-SERIF = "Georgia, 'Times New Roman', serif"
-SANS = "Arial, Helvetica, sans-serif"
+SERIF = "Georgia, serif"
+SANS = "Arial, sans-serif"
 
 
 def mark(x, y, u, fill=BLUE, opacity=1.0, outline=False):

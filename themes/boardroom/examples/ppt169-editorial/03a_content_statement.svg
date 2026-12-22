@@ -11,24 +11,24 @@
   <ns0:line id="short-rule" x1="656" y1="472" x2="1200" y2="472" stroke="#071C2C" stroke-width="4" data-pptx-layer="layout" data-pptx-editable="false" />
   <ns0:rect x="80" y="61" width="10" height="10" fill="#E3120B" data-pptx-role="decoration" id="theme-deco-01" />
   <ns0:g id="kicker" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="80 48 1120 36">
-    <ns0:text data-pptx-carrier="true" x="100" y="72" fill="#12232F" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2">THE ARGUMENT  /  IN ONE PAGE</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="100" y="72" fill="#12232F" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2">THE ARGUMENT  /  IN ONE PAGE</ns0:text>
   </ns0:g>
   <ns0:g id="title" data-pptx-placeholder="title" data-pptx-idx="2" data-pptx-bounds="80 124 1120 320">
-    <ns0:text data-pptx-carrier="true" x="80" y="220" fill="#071C2C" font-size="80" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" letter-spacing="-1">Growth is no longer<ns0:tspan x="80" dy="86.4">the constraint.</ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="80" y="220" fill="#071C2C" font-size="80" font-family="Georgia, serif" font-weight="bold" letter-spacing="-1">Growth is no longer<ns0:tspan x="80" dy="86.4">the constraint.</ns0:tspan>
     </ns0:text>
   </ns0:g>
   <ns0:g id="lead" data-pptx-placeholder="subtitle" data-pptx-idx="3" data-pptx-bounds="656 496 544 120">
-    <ns0:text data-pptx-carrier="true" x="656" y="528" fill="#071C2C" font-size="22" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">Execution is. The gap between demand<ns0:tspan x="656" dy="29.7">and revenue now sits inside the</ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="656" y="528" fill="#071C2C" font-size="22" font-family="Georgia, serif" font-weight="bold">Execution is. The gap between demand<ns0:tspan x="656" dy="29.7">and revenue now sits inside the</ns0:tspan>
       <ns0:tspan x="656" dy="29.7">operating model.</ns0:tspan>
     </ns0:text>
   </ns0:g>
   <ns0:g id="main-copy" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="80 496 544 136">
-    <ns0:text data-pptx-carrier="true" x="80" y="522" fill="#12232F" font-size="18" font-family="Georgia, 'Times New Roman', serif">Order intake is healthy. What has changed is<ns0:tspan x="80" dy="26.1">the cost of choosing, staffing and shipping:</ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="80" y="522" fill="#12232F" font-size="18" font-family="Georgia, serif">Order intake is healthy. What has changed is<ns0:tspan x="80" dy="26.1">the cost of choosing, staffing and shipping:</ns0:tspan>
       <ns0:tspan x="80" dy="26.1">six planning cycles, fourteen gates and no</ns0:tspan>
       <ns0:tspan x="80" dy="26.1">single owner of a launch.</ns0:tspan>
     </ns0:text>
   </ns0:g>
   <ns0:g id="folio" data-pptx-placeholder="slide-number" data-pptx-idx="5" data-pptx-bounds="1100 652 100 32">
-    <ns0:text data-pptx-carrier="true" x="1200" y="676" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">02 / 08</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="1200" y="676" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">02 / 08</ns0:text>
   </ns0:g>
 </ns0:svg>

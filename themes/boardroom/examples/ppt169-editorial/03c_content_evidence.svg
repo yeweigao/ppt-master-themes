@@ -7,33 +7,33 @@
   <ns0:line id="foot-rule" x1="80" y1="628" x2="1200" y2="628" stroke="#D5DCE1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false" />
   <ns0:rect x="80" y="61" width="10" height="10" fill="#E3120B" data-pptx-role="decoration" id="theme-deco-01" />
   <ns0:g id="kicker" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="80 48 1120 36">
-    <ns0:text data-pptx-carrier="true" x="100" y="72" fill="#12232F" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2">BRIEFING  /  THE GAP</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="100" y="72" fill="#12232F" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2">BRIEFING  /  THE GAP</ns0:text>
   </ns0:g>
   <ns0:g id="title" data-pptx-placeholder="title" data-pptx-idx="2" data-pptx-bounds="80 104 1120 104">
-    <ns0:text data-pptx-carrier="true" x="80" y="158" fill="#071C2C" font-size="40" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">Orders are up 7.4%. Revenue is up 2.1%.</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="80" y="158" fill="#071C2C" font-size="40" font-family="Georgia, serif" font-weight="bold">Orders are up 7.4%. Revenue is up 2.1%.</ns0:text>
   </ns0:g>
   <ns0:g id="lead" data-pptx-placeholder="subtitle" data-pptx-idx="3" data-pptx-bounds="80 214 736 64">
-    <ns0:text data-pptx-carrier="true" x="80" y="246" fill="#12232F" font-size="20" font-family="Georgia, 'Times New Roman', serif">The difference is the cost of six planning cycles, not demand.</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="80" y="246" fill="#12232F" font-size="20" font-family="Georgia, serif">The difference is the cost of six planning cycles, not demand.</ns0:text>
   </ns0:g>
   <ns0:g id="context" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="848 214 352 64">
-    <ns0:text data-pptx-carrier="true" x="848" y="238" fill="#5F6E79" font-size="16" font-family="Georgia, 'Times New Roman', serif">Index, 2022 = 100.<ns0:tspan x="848" dy="22.4">Illustrative data.</ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="848" y="238" fill="#5F6E79" font-size="16" font-family="Georgia, serif">Index, 2022 = 100.<ns0:tspan x="848" dy="22.4">Illustrative data.</ns0:tspan>
     </ns0:text>
   </ns0:g>
   <ns0:g id="exhibit" data-pptx-placeholder="object" data-pptx-binding="proxy" data-pptx-idx="5" data-pptx-bounds="80 306 736 306">
     <ns0:line x1="140" y1="545.7" x2="760" y2="545.7" stroke="#D5DCE1" stroke-width="1" />
-    <ns0:text x="128" y="550.7" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end">100</ns0:text>
+    <ns0:text x="128" y="550.7" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="end">100</ns0:text>
     <ns0:line x1="140" y1="477.1" x2="760" y2="477.1" stroke="#D5DCE1" stroke-width="1" />
-    <ns0:text x="128" y="482.1" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end">110</ns0:text>
+    <ns0:text x="128" y="482.1" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="end">110</ns0:text>
     <ns0:line x1="140" y1="408.6" x2="760" y2="408.6" stroke="#D5DCE1" stroke-width="1" />
-    <ns0:text x="128" y="413.6" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end">120</ns0:text>
+    <ns0:text x="128" y="413.6" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="end">120</ns0:text>
     <ns0:line x1="140" y1="340.0" x2="760" y2="340.0" stroke="#D5DCE1" stroke-width="1" />
-    <ns0:text x="128" y="345.0" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="end">130</ns0:text>
+    <ns0:text x="128" y="345.0" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="end">130</ns0:text>
     <ns0:line x1="140" y1="580" x2="760" y2="580" stroke="#12232F" stroke-width="1.5" />
-    <ns0:text x="140" y="604" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">2022</ns0:text>
-    <ns0:text x="295" y="604" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">2023</ns0:text>
-    <ns0:text x="450" y="604" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">2024</ns0:text>
-    <ns0:text x="605" y="604" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">2025</ns0:text>
-    <ns0:text x="760" y="604" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">2026</ns0:text>
+    <ns0:text x="140" y="604" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">2022</ns0:text>
+    <ns0:text x="295" y="604" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">2023</ns0:text>
+    <ns0:text x="450" y="604" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">2024</ns0:text>
+    <ns0:text x="605" y="604" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">2025</ns0:text>
+    <ns0:text x="760" y="604" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" text-anchor="middle">2026</ns0:text>
     <ns0:polyline points="140,545.7 295,536.1 450,524.5 605,507.3 760,490.9" fill="none" stroke="#8FA3B0" stroke-width="3" />
     <ns0:circle cx="140" cy="545.7" r="4" fill="#8FA3B0" />
     <ns0:circle cx="295" cy="536.1" r="4" fill="#8FA3B0" />
@@ -46,11 +46,11 @@
     <ns0:circle cx="450" cy="470.3" r="4" fill="#00A9F4" />
     <ns0:circle cx="605" cy="415.4" r="4" fill="#00A9F4" />
     <ns0:circle cx="760" cy="360.6" r="4" fill="#00A9F4" />
-    <ns0:text x="760" y="346.6" fill="#00A9F4" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">ORDER INTAKE 127</ns0:text>
-    <ns0:text x="760" y="518.9" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">REVENUE 108</ns0:text>
+    <ns0:text x="760" y="346.6" fill="#00A9F4" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">ORDER INTAKE 127</ns0:text>
+    <ns0:text x="760" y="518.9" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">REVENUE 108</ns0:text>
   </ns0:g>
   <ns0:g id="annotation" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="848 306 352 306">
-    <ns0:text data-pptx-carrier="true" x="848" y="332" fill="#12232F" font-size="18" font-family="Georgia, 'Times New Roman', serif">What changed<ns0:tspan x="848" dy="26.1"> </ns0:tspan>
+    <ns0:text data-pptx-carrier="true" x="848" y="332" fill="#12232F" font-size="18" font-family="Georgia, serif">What changed<ns0:tspan x="848" dy="26.1"> </ns0:tspan>
       <ns0:tspan x="848" dy="26.1">The order book grew</ns0:tspan>
       <ns0:tspan x="848" dy="26.1">faster than the ability</ns0:tspan>
       <ns0:tspan x="848" dy="26.1">to convert it. Price is</ns0:tspan>
@@ -59,9 +59,9 @@
     </ns0:text>
   </ns0:g>
   <ns0:g id="source" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="80 644 900 32">
-    <ns0:text data-pptx-carrier="true" x="80" y="668" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" letter-spacing="2">ILLUSTRATIVE EXHIBIT  ·  ALL FIGURES ARE DEMONSTRATION DATA</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="80" y="668" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" letter-spacing="2">ILLUSTRATIVE EXHIBIT  ·  ALL FIGURES ARE DEMONSTRATION DATA</ns0:text>
   </ns0:g>
   <ns0:g id="folio" data-pptx-placeholder="slide-number" data-pptx-idx="8" data-pptx-bounds="1100 652 100 32">
-    <ns0:text data-pptx-carrier="true" x="1200" y="676" fill="#5F6E79" font-size="14" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">03 / 08</ns0:text>
+    <ns0:text data-pptx-carrier="true" x="1200" y="676" fill="#5F6E79" font-size="14" font-family="Arial, sans-serif" font-weight="bold" letter-spacing="2" text-anchor="end">03 / 08</ns0:text>
   </ns0:g>
 </ns0:svg>
